@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${titulo} + ' | Mi App Java'">Inicio</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">Mi<span>App</span>Java</div>
+    <nav>
+        <a href="/" class="active">Inicio</a>
+        <a href="/productos">Productos</a>
+        <a href="/contacto">Contacto</a>
+    </nav>
+</div>
+
+<div class="container">
+    <div class="card">
+        <span class="badge">Spring Boot + Maven</span>
+        <h1>Bienvenido a tu aplicación web en Java</h1>
+        <p class="subtitle">
+            Esta página se generó en el servidor Java y se muestra en tu navegador.
+            Hora del servidor: <strong th:text="${fecha}">--</strong>
+        </p>
+
+        <form th:action="@{/saludo}" method="get">
+            <input type="text" name="nombre" placeholder="Escribí tu nombre...">
+            <button type="submit">Saludar</button>
+        </form>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <span class="badge">Backend</span>
+            <p>Java 17 + Spring Boot corriendo con un servidor Tomcat embebido.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Frontend</span>
+            <p>Vistas renderizadas con Thymeleaf, sin necesidad de instalar nada extra.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Build</span>
+            <p>Todo el proyecto se compila y ejecuta con un solo comando Maven.</p>
+        </div>
+    </div>
+</div>
+
+<footer>Proyecto de ejemplo &middot; Java + Maven + Spring Boot</footer>
+
+</body>
+</html>

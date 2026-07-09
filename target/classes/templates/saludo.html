@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${titulo} + ' | Mi App Java'">Saludo</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">Mi<span>App</span>Java</div>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/productos">Productos</a>
+        <a href="/contacto">Contacto</a>
+    </nav>
+</div>
+
+<div class="container">
+    <div class="card">
+        <span class="badge">Resultado</span>
+        <h1>
+            ¡Hola, <span th:text="${nombre}">amigo</span>!
+        </h1>
+        <p class="subtitle">Este texto fue generado dinámicamente por el servidor Java a partir de tu formulario.</p>
+        <a href="/" style="color:#5b8cff;">← Volver al inicio</a>
+    </div>
+</div>
+
+<footer>Proyecto de ejemplo &middot; Java + Maven + Spring Boot</footer>
+
+</body>
+</html>

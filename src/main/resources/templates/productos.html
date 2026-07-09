@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${titulo} + ' | Mi App Java'">Productos</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">Mi<span>App</span>Java</div>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/productos" class="active">Productos</a>
+        <a href="/contacto">Contacto</a>
+    </nav>
+</div>
+
+<div class="container">
+    <div class="card">
+        <span class="badge">Catálogo</span>
+        <h1>Productos</h1>
+        <p class="subtitle">Ejemplo de una segunda "ventana" / vista de la aplicación.</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <span class="badge">#001</span>
+            <p>Producto A — descripción de ejemplo.</p>
+        </div>
+        <div class="card">
+            <span class="badge">#002</span>
+            <p>Producto B — descripción de ejemplo.</p>
+        </div>
+        <div class="card">
+            <span class="badge">#003</span>
+            <p>Producto C — descripción de ejemplo.</p>
+        </div>
+    </div>
+</div>
+
+<footer>Proyecto de ejemplo &middot; Java + Maven + Spring Boot</footer>
+
+</body>
+</html>
